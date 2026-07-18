@@ -1,0 +1,15 @@
+Source: firmware-cnm-wave420l
+Section: non-free-firmware/kernel
+Priority: optional
+Maintainer: Packaging Maintainer <maintainer@example.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: firmware-cnm-wave420l
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends}
+Description: firmware for the Chips&Media Wave420L video codec
+ Provides the firmware requested by the Wave420L V4L2 mem2mem codec driver
+ used by Sophgo CV1800B and SG2002 systems.

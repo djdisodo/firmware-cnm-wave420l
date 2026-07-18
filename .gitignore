@@ -1,0 +1,11 @@
+*.build
+*.buildinfo
+*.changes
+*.deb
+*.dsc
+*.tar.*
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/*.substvars
+debian/firmware-cnm-wave420l/
