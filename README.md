@@ -21,3 +21,14 @@ This is the filename requested by the CV1800B/SG2002 Wave420L V4L2 driver.
 No explicit firmware redistribution license was found adjacent to the BSP
 binary. The Debian metadata records it as binary-only firmware rather than
 assigning an open-source license.
+
+## CI
+
+CI builds the native source package, builds it in an isolated `sbuild`
+environment, and checks the installed firmware path and SHA-256. The `build`
+workflow runs on pushes to `main` and only uploads build artifacts.
+The `publish` workflow has no push trigger: it is started manually from the
+Actions tab, rebuilds `main`, signs, and publishes through `deb-s3`.
+
+Both workflows call the shared `slopization/debian-ci` workflow. The build
+implementation is not stored in this repository.
