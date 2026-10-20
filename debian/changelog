@@ -1,6 +1,0 @@
-firmware-cnm-wave420l (1.0.0) unstable; urgency=medium
-
-  * Initial Debian package for the SG2002 Wave420L firmware.
-  * Install the BSP monet.bin firmware under the kernel firmware name.
-
- -- Packaging Maintainer <maintainer@example.com>  Sat, 18 Jul 2026 23:10:00 +0900
