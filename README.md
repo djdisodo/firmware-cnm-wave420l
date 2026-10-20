@@ -22,5 +22,7 @@ and optional raw tag. Its caller pins an immutable packaging SHA. A separate
 manual workflow in the recipe repository publishes an existing artifact without
 rebuilding.
 
-Local split only: the GitHub source repository and shared CI `v2` release are
-not published. Historical commits retain the former combined layout.
+The existing GitHub source URL remains `slopization/firmware-cnm-wave420l`.
+No split code was pushed; the remote still has its former combined layout.
+Shared CI `v2`, the new `-debian` recipe repo, and App installation are not yet
+activated. Historical commits retain the former combined layout.
