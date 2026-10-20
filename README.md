@@ -12,12 +12,15 @@ No explicit redistribution license was found adjacent to the upstream binary.
 Keeping this payload locally does not establish permission to redistribute it.
 
 Debian packaging lives separately in
-[firmware-cnm-wave420l](../firmware-cnm-wave420l/README.md) and installs the bytes
+[firmware-cnm-wave420l-debian](../firmware-cnm-wave420l-debian/README.md) and installs the bytes
 as `/usr/lib/firmware/cnm/wave420l_codec_fw.bin`. No `debian/` lives here.
 
-The source build workflow pins an exact recipe commit. Pushes to `master` and
-version tags build artifacts only. A separate manual workflow publishes an
-existing build, without rebuilding.
+This source repository contains no Debian build or publish workflows. The GitHub
+App bridge observes pushes to `master` and version tags, then dispatches the
+recipe repository’s `build.yml` on `main` with the exact source repository, SHA
+and optional raw tag. Its caller pins an immutable packaging SHA. A separate
+manual workflow in the recipe repository publishes an existing artifact without
+rebuilding.
 
 Local split only: the GitHub source repository and shared CI `v2` release are
 not published. Historical commits retain the former combined layout.
